@@ -26,6 +26,7 @@ def draw_cl_compare():
             ax.plot(x, y90, '--', color=col, lw=1.4)
         ax.set_xscale('log'); ax.set_yscale('log'); ax.set_xlim(1e3, 1e7)
         ax.tick_params(labelsize=FS1['tick'])
+        ax.tick_params(axis='x', which='major', pad=0.7 * plt.rcParams['xtick.major.pad'])   # as in Fig. 5
         ax.set_ylabel(r'Lifetime, $\tau$ [s]' if kind == 'decay' else r'Cross section, $\langle\sigma v\rangle$ [cm$^3$ s$^{-1}$]', fontsize=FS1['label'])
         ax.annotate(('Decay' if kind == 'decay' else 'Annihilation') + r' into $\nu\bar\nu$', (0, 1), xycoords='axes fraction',
                     xytext=(15, -15), textcoords='offset points', ha='left', va='top', fontsize=FS1['text'], bbox=BOX1)

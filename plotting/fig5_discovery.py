@@ -7,16 +7,16 @@ from plotting.data import load
 
 _D = load('fig5_discovery')
 IC_RATIO = _D['IC_RATIO']
-disc = _D['disc']
+dglob = _D['dglob']
 fc = _D['fc']
 today = _D['today']
 
-LEVEL = {3: '3s_2dof', 5: '5s_2dof'}
+LEVEL = {3: '3s', 5: '5s'}
 
 
 def discovery_line(set_, kind, z):
     # the lifetime (decay) or cross section (annihilation) discovered at z sigma, mass free, at each grid mass
-    pts = sorted((r['log10_m'], r['k_needed'][LEVEL[z]]) for r in disc if r['set'] == set_ and r['kind'] == kind)
+    pts = sorted((r['log10_m'], r['k_needed_global'][LEVEL[z]]) for r in dglob['benchmarks'] if r['set'] == set_ and r['kind'] == kind)
     g = fc[(fc.set == set_) & (fc.kind == kind)].sort_values('mass')
     if set_ == 'icecube':
         s90 = g.limit_95 / IC_RATIO if kind == 'annihilation' else g.limit_95 * IC_RATIO
@@ -44,7 +44,7 @@ def draw_discovery():
         ax.fill_between(d.mass, d.limit90, lo / 10 if kind == 'decay' else hi * 10, color='0.88', lw=0, zorder=1)
         ax.set_ylim(lo, hi)
         ax.text(0.27 if kind == 'decay' else 0.35, 0.09 if kind == 'decay' else 0.68,   # inside the shading, clear of the
-                'Excluded today\n' + r'(90\% C.L.)', transform=ax.transAxes, ha='center',   # ticks, the lines and the legend
+                'Excluded by\npresent limits\n' + r'(90\% C.L.)', transform=ax.transAxes, ha='center',   # ticks, the lines and the legend
                 va='bottom' if kind == 'decay' else 'top', fontsize=FS1['text'], color='0.35', zorder=5, multialignment='center')
         ax.tick_params(labelsize=FS1['tick'])
         ax.tick_params(axis='x', which='major', pad=0.7 * plt.rcParams['xtick.major.pad'])

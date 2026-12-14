@@ -49,6 +49,7 @@ def draw_measure_flux():
         ax.set_xscale('log'); ax.set_yscale('log'); ax.set_xlim(1e3, 1e7)
         ax.set_ylim(1e-11, 3e-5)
         ax.tick_params(labelsize=FS1['tick'])
+        ax.tick_params(axis='x', which='major', pad=0.7 * plt.rcParams['xtick.major.pad'])   # as in Fig. 5
         ax.annotate(('Decay' if kind == 'decay' else 'Annihilation') + r' into $\nu\bar\nu$', (1, 1), xycoords='axes fraction',
                     xytext=(-15, -15), textcoords='offset points', ha='right', va='top', fontsize=FS1['text'], bbox=BOX1)
     axes[-1].set_xlabel(r'Neutrino energy, $E_\nu$ [GeV]', fontsize=FS1['label'])

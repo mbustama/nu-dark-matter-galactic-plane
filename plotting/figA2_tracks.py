@@ -45,7 +45,7 @@ def draw_figA1c():
     rax.set_xlabel(r'Right ascension, $\alpha$ [$^\circ$]', fontsize=FS1['label'])
     rax.xaxis.set_major_locator(matplotlib.ticker.MultipleLocator(60)); rax.xaxis.set_minor_locator(matplotlib.ticker.MultipleLocator(10))
     rax.tick_params(labelsize=FS1['tick'])
-    rax.tick_params(axis='x', which='major', pad=0.7 * plt.rcParams['xtick.major.pad'])
+    rax.tick_params(axis='x', which='major', pad=0.65 * plt.rcParams['xtick.major.pad'])   # as in Fig. 6
     fig.align_ylabels([ax, rax])
     p = ax.get_position()
     fig.legend(hs, ['IceTracks-DR2', 'Scrambled expectation'], loc='lower left',

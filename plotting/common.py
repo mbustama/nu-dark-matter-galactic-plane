@@ -23,6 +23,8 @@ from matplotlib.transforms import Bbox
 import math
 import matplotlib.legend_handler
 from scipy.interpolate import PchipInterpolator
+from matplotlib.patches import Polygon as _Poly
+from scipy.optimize import brentq as _brentq
 
 from pathlib import Path
 

@@ -10,7 +10,7 @@ fA2 = _D['fA2']
 tA2 = _D['tA2']
 
 VAR2 = [('Burkert', 'Burkert halo', '#0072B2', '-'), ('Einasto', 'Einasto halo', '#CC79A7', '-'),
-        ('free', 'Generalized NFW, inner slope free (today only)', '#E69F00', '--'),
+        ('free', 'Generalized NFW, inner slope free (present limits only)', '#E69F00', '--'),
         ('cringe', r"Band $|b| < 8^\circ$ kept, CRINGE's shape (projected only)", '#56B4E9', '--')]
 
 

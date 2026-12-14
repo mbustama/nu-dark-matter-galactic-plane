@@ -67,13 +67,14 @@ def draw_measure(xr=(40, 160)):
         ax.set_ylim(*yl)
         ax.fill_between(d.mass / 1e3, d.limit90, yl[0] / 10 if kind == 'decay' else yl[1] * 10, color='0.88', lw=0, zorder=1)
         if kind == 'decay':                               # the top panel only, raised clear of the ticks
-            ax.text(0.97, 0.075, r'Excluded today (90\% C.L.)', transform=ax.transAxes, ha='right', va='bottom',
+            ax.text(0.97, 0.075, r'Excluded by present limits (90\% C.L.)', transform=ax.transAxes, ha='right', va='bottom',
                     fontsize=FS1['text'], color='0.35', zorder=5)
         ax.xaxis.set_major_locator(matplotlib.ticker.MultipleLocator(20))
         ax.xaxis.set_major_formatter(matplotlib.ticker.FormatStrFormatter('%d'))
         ax.xaxis.set_minor_locator(matplotlib.ticker.MultipleLocator(5))     # every 5 TeV
         ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
         ax.tick_params(labelsize=FS1['tick'], which='both')
+        ax.tick_params(axis='x', which='major', pad=0.65 * plt.rcParams['xtick.major.pad'])   # 35% closer to the axis
         ax.set_ylabel(r'Lifetime, $\tau$ [s]' if kind == 'decay' else r'Cross section, $\langle\sigma v\rangle$ [cm$^3$ s$^{-1}$]', fontsize=FS1['label'])
         ax.annotate(('Decay' if kind == 'decay' else 'Annihilation') + r' into $\nu\bar\nu$', (0, 1), xycoords='axes fraction',
                     xytext=(15, -15), textcoords='offset points', ha='left', va='top', fontsize=FS1['text'], bbox=BOX1, zorder=6)

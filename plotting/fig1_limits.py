@@ -138,7 +138,7 @@ def strongest_published(kind):
     return m, best
 
 
-H_FIG1 = 4.6   # Fig. 1's height before the legend's extra lines
+H_FIG1 = 4.6
 
 
 def draw_fig1(sets=SETS1, panel=dict(bbox=BOX1, color='k'), published='each', cl=90, h=H_FIG1):
@@ -158,8 +158,9 @@ def draw_fig1(sets=SETS1, panel=dict(bbox=BOX1, color='k'), published='each', cl
             m_, b_ = strongest_published(kind)
             ok = np.isfinite(b_)
             ln, = ax.plot(m_[ok], b_[ok], '-', color=C_PUB, lw=1.0, zorder=2)      # its border solid
-            named.append((ax, ln, PUB_STRONGEST, 5.6 if kind == 'decay' else 4.0,      # the name inside the hatched region
-                          ('below', 'above') if kind == 'decay' else ('above', 'below')))
+            if kind == 'decay':                           # the name inside the hatched region, in the top panel only
+                named.append((ax, ln, PUB_STRONGEST, 5.6,     # "You can remove 'disfavored earlier' from the bottom panel",
+                              ('below', 'above')))
         for src, g in (pub[pub.kind == kind].groupby('source') if published == 'each' else []):
             g = g.sort_values('mass_GeV')
             g = g[(g.mass_GeV >= 1e3) & (g.mass_GeV <= 1e7)]
