@@ -1,4 +1,4 @@
-"""Fig. 1 of the paper: limits on heavy dark matter that decays or annihilates into neutrinos, today and projected.
+"""Fig. 1 of the paper: limits on heavy dark matter that decays or annihilates into neutrinos, present and projected.
 
 Redrawn from data/figures/fig1_limits.json by make().  The drawing code is the paper's.
 """

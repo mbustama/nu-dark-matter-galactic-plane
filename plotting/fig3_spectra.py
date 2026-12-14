@@ -1,4 +1,4 @@
-"""Fig. 3 of the paper: neutrino fluxes averaged over the sky: dark matter at today's limits and other high-energy fluxes.
+"""Fig. 3 of the paper: neutrino fluxes averaged over the sky: dark matter at present limits and other high-energy fluxes.
 
 Redrawn from data/figures/fig3_spectra.json by make().  The drawing code is the paper's.
 """

@@ -1,4 +1,4 @@
-"""Fig. A.3 of the paper: today's limits against pseudo-experiments without dark matter.
+"""Fig. A.3 of the paper: present limits against pseudo-experiments without dark matter.
 
 Redrawn from data/figures/figA3_pseudoexperiments.json by make().  The drawing code is the paper's.
 """

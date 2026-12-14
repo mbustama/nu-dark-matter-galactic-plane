@@ -5,7 +5,7 @@
  "how_to_read": "Each entry of \"objects\" is one object that the plotting module reads, with a description and its value; plotting/data.py reads them back (see its docstring for the markers __array__, __table__, __tuple__, __dict__ and __namespace__).",
  "objects": {
   "FLUX": {
-   "description": "Dark-matter fluxes at today's 90% limit, keyed by (kind, mass in GeV): (limit, Galactic flux, extragalactic flux, line), with the fluxes E^2 Phi [GeV cm^-2 s^-1 sr^-1] averaged over the sky in bins of 0.02 dex in energy, and the line as (energy [GeV], E Phi_line).",
+   "description": "Dark-matter fluxes at the present 90% limit, keyed by (kind, mass in GeV): (limit, Galactic flux, extragalactic flux, line), with the fluxes E^2 Phi [GeV cm^-2 s^-1 sr^-1] averaged over the sky in bins of 0.02 dex in energy, and the line as (energy [GeV], E Phi_line).",
    "value": {
     "__dict__": [
      [

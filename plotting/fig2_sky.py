@@ -12,7 +12,6 @@ sky = _D['sky']
 lon = np.radians(np.linspace(-180, 180, 721))        # the plotted longitude, x = -l (l increasing to the left)
 lat = np.radians(np.linspace(-90, 90, 361))
 LON, LAT = np.meshgrid(0.5 * (lon[1:] + lon[:-1]), 0.5 * (lat[1:] + lat[:-1]))
-W = 3.4
 F = fonts(W, 'one')
 
 

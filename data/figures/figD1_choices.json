@@ -21,7 +21,7 @@
    }
   },
   "tA2": {
-   "description": "Today's limits (95% C.L.) for each halo and with the inner slope free (variant \"free\").",
+   "description": "Present limits (95% C.L.) for each halo and with the inner slope free (variant \"free\").",
    "value": {
     "__table__": {
      "columns": ["kind", "mass", "variant", "limit"],

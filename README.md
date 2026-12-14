@@ -3,7 +3,7 @@
 Data and code for the paper *Dark matter or the Galactic plane? Present and future high-energy neutrino limits on dark matter decay and annihilation*, by Mauricio Bustamante. arXiv: to be added.
 
 <p align="center">
-  <img src="figures/fig1_limits.png" width="420" alt="Limits on the lifetime and annihilation cross section of heavy dark matter that decays or annihilates into neutrinos: today's limits from IceCube's public events, the projected limits of future telescopes, and the earlier limits of neutrino collaborations.">
+  <img src="figures/fig1_limits.png" width="420" alt="Limits on the lifetime and annihilation cross section of heavy dark matter that decays or annihilates into neutrinos: present limits from IceCube's public events, the projected limits of future telescopes, and the earlier limits of neutrino collaborations.">
 </p>
 
 *Limits on heavy dark matter that decays or annihilates into neutrinos (Fig. 1 of the paper).*
@@ -11,13 +11,15 @@ Data and code for the paper *Dark matter or the Galactic plane? Present and futu
 Dark matter heavier than about 1 TeV that decays or annihilates would produce high-energy neutrinos. From the halo of
 the Milky Way, they would be brightest toward the Galactic Center, where the neutrinos of the Galactic plane are
 brightest too. The paper searches for them in IceCube's public showers and tracks, for dark-matter masses between
-1 TeV and 10 PeV and for decay and annihilation into neutrinos, tau leptons, or bottom quarks, with the systematic
-uncertainties that IceCube states. These events already set limits stronger than all published neutrino limits at
+1 TeV and 10 PeV and for decay and annihilation into neutrinos, tau leptons, or bottom quarks. It models the detector
+with public information and includes the systematic uncertainties that IceCube states.
+These events already set limits stronger than all published neutrino limits at
 every mass tested, typically by an order of magnitude for decay and a few times for annihilation, both into neutrinos
 (90% C.L.). Future neutrino telescopes combined would strengthen these limits about threefold, but only if the analysis
 fits the neutrinos of the Galactic plane; otherwise, it would report a false detection of dark matter of up to 19
-sigma. With the plane fitted, these telescopes could make a 5-sigma discovery of dark matter still allowed today, at
-many masses between 1 and 500 TeV, and measure its mass to about 5% and its lifetime or cross section to about 30%.
+sigma. With the plane fitted, these telescopes could make a 5-sigma discovery of dark matter still allowed by present
+limits, at several masses between 1.5 and 500 TeV, and measure its mass to about 5% and its lifetime or cross section
+to about 30%.
 
 This repository holds every limit of the paper, the published limits it compares with, and the numbers and code that
 redraw every figure of the paper.
@@ -58,9 +60,9 @@ cm$^3$ s$^{-1}$. Masses are in GeV. The limits are one-sided, at 90% and 95% C.L
 
 | Key | What it holds |
 |---|---|
-| `today` | Today's limits from IceCube's public showers and tracks, at 90% and 95% C.L., for three halos (NFW, Burkert, Einasto) and six channels |
-| `today_expected` | The median and the 68% and 95% bands of today's 95% C.L. limits in 200 pseudo-experiments without dark matter (NFW) |
-| `today_inner_slope_free` | Today's 95% C.L. limits with the inner slope of the halo left free |
+| `present` | Present limits from IceCube's public showers and tracks, at 90% and 95% C.L., for three halos (NFW, Burkert, Einasto) and six channels |
+| `present_expected` | The median and the 68% and 95% bands of the present 95% C.L. limits in 200 pseudo-experiments without dark matter (NFW) |
+| `present_inner_slope_free` | Present 95% C.L. limits with the inner slope of the halo left free |
 | `projected` | The median projected limits of three sets of telescopes, for three halos and six channels, at 95% C.L., and at 90% C.L. for the NFW halo and the two larger sets |
 | `projected_band_kept` | The projected limits with the band of the Galactic plane kept in the fit (NFW, 95% C.L.) |
 
@@ -76,8 +78,8 @@ With Python's standard library only:
 import json
 
 limits = json.load(open("data/limits.json"))
-today = limits["today"]["limits"]["NFW"]["decay"]["nu"]
-for m, tau in zip(today["mass_GeV"], today["limit_90cl"]):
+present = limits["present"]["limits"]["NFW"]["decay"]["nu"]
+for m, tau in zip(present["mass_GeV"], present["limit_90cl"]):
     print(f"m = {m:.3g} GeV: lifetime > {tau:.3g} s (90% C.L.)")
 ```
 
@@ -97,10 +99,10 @@ fonts is needed (for example, TeX Live).
 
 | Figure in the paper | What it shows | File | Data | Code |
 |---|---|---|---|---|
-| Fig. 1 | Limits on heavy dark matter that decays or annihilates into neutrinos, today and projected. | `figures/fig1_limits.pdf` | `data/figures/fig1_limits.json` | `plotting/fig1_limits.py` |
-| Fig. 1 | Limits on heavy dark matter that decays or annihilates into neutrinos, today and projected. | `figures/fig1_limits_each_published.pdf` | `data/figures/fig1_limits.json` | `plotting/fig1_limits.py` |
+| Fig. 1 | Limits on heavy dark matter that decays or annihilates into neutrinos, present and projected. | `figures/fig1_limits.pdf` | `data/figures/fig1_limits.json` | `plotting/fig1_limits.py` |
+| Fig. 1 | Limits on heavy dark matter that decays or annihilates into neutrinos, present and projected. | `figures/fig1_limits_each_published.pdf` | `data/figures/fig1_limits.json` | `plotting/fig1_limits.py` |
 | Fig. 2 | Where on the sky the neutrino signal of dark matter in the Galaxy comes from. | `figures/fig2_sky.pdf` | `data/figures/fig2_sky.json` | `plotting/fig2_sky.py` |
-| Fig. 3 | Neutrino fluxes averaged over the sky: dark matter at today's limits and other high-energy fluxes. | `figures/fig3_spectra.pdf` | `data/figures/fig3_spectra.json` | `plotting/fig3_spectra.py` |
+| Fig. 3 | Neutrino fluxes averaged over the sky: dark matter at present limits and other high-energy fluxes. | `figures/fig3_spectra.pdf` | `data/figures/fig3_spectra.json` | `plotting/fig3_spectra.py` |
 | Fig. 4 | False detection of dark matter in simulated data without it, for each treatment of the Galactic plane in the fit. | `figures/fig4_false_detection.pdf` | `data/figures/fig4_false_detection.json` | `plotting/fig4_false_detection.py` |
 | Fig. 5 | Discovery reach of future neutrino telescopes. | `figures/fig5_discovery.pdf` | `data/figures/fig5_discovery.json` | `plotting/fig5_discovery.py` |
 | Fig. 6 | Mass and lifetime or cross section of dark matter measured by future neutrino telescopes. | `figures/fig6_measurement.pdf` | `data/figures/fig6_measurement.json` | `plotting/fig6_measurement.py` |
@@ -109,7 +111,8 @@ fonts is needed (for example, TeX Live).
 | Figs. 8 and 9 | Limits on the lifetime (Fig. 8) and on the annihilation cross section (Fig. 9) in every channel. | `figures/fig9_channels_annihilation.pdf` | `data/figures/fig8_9_channels.json` | `plotting/fig8_9_channels.py` |
 | Fig. A.1 | IceCube's public showers against the model without dark matter. | `figures/figA1_showers.pdf` | `data/figures/figA1_showers.json` | `plotting/figA1_showers.py` |
 | Fig. A.2 | The tracks of IceTracks-DR2 against their expectation from exchanged times. | `figures/figA2_tracks.pdf` | `data/figures/figA2_tracks.json` | `plotting/figA2_tracks.py` |
-| Fig. A.3 | Today's limits against pseudo-experiments without dark matter. | `figures/figA3_pseudoexperiments.pdf` | `data/figures/figA3_pseudoexperiments.json` | `plotting/figA3_pseudoexperiments.py` |
+| Fig. A.3 | Present limits against pseudo-experiments without dark matter. | `figures/figA3_pseudoexperiments.pdf` | `data/figures/figA3_pseudoexperiments.json` | `plotting/figA3_pseudoexperiments.py` |
+| Fig. B.1 | The 16 terms of the Galactic plane in the fit of our forecasts. | `figures/figB1_plane_terms.pdf` | `data/figures/figB1_plane_terms.json` | `plotting/figB1_plane_terms.py` |
 | Fig. C.1 | Lifetime and cross section that a fit without a model of the Galactic plane would report as detected. | `figures/figC1_false_detection_parameters.pdf` | `data/figures/figC1_false_detection_parameters.json` | `plotting/figC1_false_detection_parameters.py` |
 | Fig. D.1 | Limits for other choices of the halo and of the treatment of the plane, relative to the main result. | `figures/figD1_choices.pdf` | `data/figures/figD1_choices.json` | `plotting/figD1_choices.py` |
 | Fig. E.1 | Our limits at two statistical thresholds. | `figures/figE1_confidence_levels.pdf` | `data/figures/figE1_confidence_levels.json` | `plotting/figE1_confidence_levels.py` |

@@ -24,6 +24,7 @@ MODULES = ['fig1_limits',
            'figA1_showers',
            'figA2_tracks',
            'figA3_pseudoexperiments',
+           'figB1_plane_terms',
            'figC1_false_detection_parameters',
            'figD1_choices',
            'figE1_confidence_levels']

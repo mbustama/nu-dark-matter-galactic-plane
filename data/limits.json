@@ -2,7 +2,7 @@
  "paper": "Dark matter or the Galactic plane? Present and future high-energy neutrino limits on dark matter decay and annihilation",
  "author": "Mauricio Bustamante",
  "arxiv": "to be added",
- "how_to_read": "Every limit is given mass by mass, as lists of equal length: \"mass_GeV\", the dark-matter mass in GeV, and the limits at those masses. For decay, a limit is the lowest lifetime allowed, tau in s (lifetimes below it are excluded); for annihilation, it is the highest velocity-averaged cross section allowed, <sigma v> in cm^3 s^-1 (larger ones are excluded). limit_90cl and limit_95cl are one-sided limits at 90% and 95% C.L. (Delta chi^2 = 1.64 and 2.71). Nested as [halo][kind][channel] for today, and [telescope set][halo][kind][channel] for the projections.",
+ "how_to_read": "Every limit is given mass by mass, as lists of equal length: \"mass_GeV\", the dark-matter mass in GeV, and the limits at those masses. For decay, a limit is the lowest lifetime allowed, tau in s (lifetimes below it are excluded); for annihilation, it is the highest velocity-averaged cross section allowed, <sigma v> in cm^3 s^-1 (larger ones are excluded). limit_90cl and limit_95cl are one-sided limits at 90% and 95% C.L. (Delta chi^2 = 1.64 and 2.71). Nested as [halo][kind][channel] for \"present\", and [telescope set][halo][kind][channel] for the projections.",
  "channels": {
   "nue": "nu_e + nu_e-bar",
   "numu": "nu_mu + nu_mu-bar",
@@ -22,8 +22,8 @@
   "existing": "IceCube (15 years), KM3NeT/ARCA and Baikal-GVD (10 years each at full size)",
   "all8": "All eight telescopes: IceCube (15 years); KM3NeT/ARCA, Baikal-GVD, P-ONE, TRIDENT, NEON, HUNT and IceCube-Gen2 (10 years each at full size)"
  },
- "today": {
-  "description": "Today's limits, from IceCube's public showers (Galactic-plane cascade sample, 59592 events) and tracks (IceTracks-DR2), with the systematic uncertainties that IceCube states as nuisance parameters. Fig. 1, Figs. 8 and 9, Sec. III of the paper.",
+ "present": {
+  "description": "Present limits, from IceCube's public showers (Galactic-plane cascade sample, 59592 events) and tracks (IceTracks-DR2), with the systematic uncertainties that IceCube states as nuisance parameters. Fig. 1, Figs. 8 and 9, Sec. III of the paper.",
   "limits": {
    "NFW": {
     "annihilation": {
@@ -225,8 +225,8 @@
    }
   }
  },
- "today_expected": {
-  "description": "Today's limits at 95% C.L. in 200 pseudo-experiments without dark matter, NFW halo: median and the bands that hold 68% and 95% of them (lower, upper). Fig. A.3.",
+ "present_expected": {
+  "description": "Present limits at 95% C.L. in 200 pseudo-experiments without dark matter, NFW halo: median and the bands that hold 68% and 95% of them (lower, upper). Fig. A.3.",
   "limits": {
    "annihilation": {
     "b": {
@@ -378,8 +378,8 @@
    }
   }
  },
- "today_inner_slope_free": {
-  "description": "Today's limits at 95% C.L. with a generalized NFW halo whose inner slope is left free between 0 and 1.4. Fig. D.1.",
+ "present_inner_slope_free": {
+  "description": "Present limits at 95% C.L. with a generalized NFW halo whose inner slope is left free between 0 and 1.4. Fig. D.1.",
   "limits": {
    "annihilation": {
     "nue": {

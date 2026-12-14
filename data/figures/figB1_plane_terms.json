@@ -1,0 +1,7 @@
+{
+ "paper": "Dark matter or the Galactic plane? Present and future high-energy neutrino limits on dark matter decay and annihilation",
+ "figure": "Fig. B.1",
+ "plotting_module": "plotting/figB1_plane_terms.py",
+ "how_to_read": "Each entry of \"objects\" is one object that the plotting module reads, with a description and its value; plotting/data.py reads them back (see its docstring for the markers __array__, __table__, __tuple__, __dict__ and __namespace__).",
+ "objects": {}
+}

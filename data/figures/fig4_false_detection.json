@@ -5,7 +5,7 @@
  "how_to_read": "Each entry of \"objects\" is one object that the plotting module reads, with a description and its value; plotting/data.py reads them back (see its docstring for the markers __array__, __table__, __tuple__, __dict__ and __namespace__).",
  "objects": {
   "TODAY_FAKE": {
-   "description": "The largest false detection in today's search [sigma]: it uses no directions, so the plane cannot mimic dark matter.",
+   "description": "The largest false detection in the present search [sigma]: it uses no directions, so the plane cannot mimic dark matter.",
    "value": 0.0844388383698674
   },
   "fk": {

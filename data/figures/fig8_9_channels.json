@@ -79,7 +79,7 @@
    }
   },
   "today4": {
-   "description": "Today's 90% C.L. limits in every channel, NFW halo.",
+   "description": "Present 90% C.L. limits in every channel, NFW halo.",
    "value": {
     "__table__": {
      "columns": ["channel", "kind", "mass", "limit90"],

@@ -142,6 +142,8 @@ def spills(fig, axes):
             out.append(('legend text wider than its box', t.get_text()[:30]))
     return out
 
+W = 3.4
+
 C_PLANE, C_DIFF, C_ATM = '#228833', '#AA3377', '0.55'  # as in the parent project's spectra figure
 
 LGT = np.round(np.arange(3.0, 7.0 + 1e-9, 0.02), 6)   # bins of 0.02 dex

@@ -5,7 +5,7 @@
  "how_to_read": "Each entry of \"objects\" is one object that the plotting module reads, with a description and its value; plotting/data.py reads them back (see its docstring for the markers __array__, __table__, __tuple__, __dict__ and __namespace__).",
  "objects": {
   "today": {
-   "description": "Today's limits from IceCube's public showers and tracks, channel nu nubar, NFW halo: limit (95% C.L.) and limit90 (90% C.L.), for each kind and mass [GeV].",
+   "description": "Present limits from IceCube's public showers and tracks, channel nu nubar, NFW halo: limit (95% C.L.) and limit90 (90% C.L.), for each kind and mass [GeV].",
    "value": {
     "__table__": {
      "columns": ["kind", "mass", "limit", "limit90"],
@@ -21,7 +21,7 @@
    }
   },
   "toyq": {
-   "description": "Today's 95% C.L. limits in 200 pseudo-experiments without dark matter: their 2.5th, 16th, 50th, 84th and 97.5th percentiles, for each kind, channel and mass.",
+   "description": "Present 95% C.L. limits in 200 pseudo-experiments without dark matter: their 2.5th, 16th, 50th, 84th and 97.5th percentiles, for each kind, channel and mass.",
    "value": {
     "__table__": {
      "columns": ["q2.5", "q16", "q50", "q84", "q97.5", "kind", "channel", "mass"],

@@ -9,7 +9,7 @@
    "value": 1.3094613634633192
   },
   "dglob": {
-   "description": "",
+   "description": "Discovery thresholds at a global significance, which accounts for the search over masses (method of Gross & Vitells): \"sets\" holds, for each telescope set and kind, the correlation length of the search in log10 of the mass and the thresholds of the test statistic; \"benchmarks\" holds, at each tested mass (log10_m, in GeV), the strengths tried (k, in units of the set's projected 90% C.L. limit), their test statistics (TS) and the strength needed for a discovery at 3 and 5 sigma (k_needed_global).",
    "value": {
     "method": "Gross & Vitells, EPJC 70, 525 (2010); one-sided strength; Gaussian correlation in log10 m",
     "range_decades": {
@@ -675,7 +675,7 @@
    }
   },
   "today": {
-   "description": "Today's limits from IceCube's public showers and tracks, channel nu nubar, NFW halo: limit (95% C.L.) and limit90 (90% C.L.), for each kind and mass [GeV].",
+   "description": "Present limits from IceCube's public showers and tracks, channel nu nubar, NFW halo: limit (95% C.L.) and limit90 (90% C.L.), for each kind and mass [GeV].",
    "value": {
     "__table__": {
      "columns": ["kind", "mass", "limit", "limit90"],

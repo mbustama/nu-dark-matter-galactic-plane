@@ -23840,7 +23840,7 @@
    }
   },
   "today": {
-   "description": "Today's limits from IceCube's public showers and tracks, channel nu nubar, NFW halo: limit (95% C.L.) and limit90 (90% C.L.), for each kind and mass [GeV].",
+   "description": "Present limits from IceCube's public showers and tracks, channel nu nubar, NFW halo: limit (95% C.L.) and limit90 (90% C.L.), for each kind and mass [GeV].",
    "value": {
     "__table__": {
      "columns": ["kind", "mass", "limit", "limit90"],
