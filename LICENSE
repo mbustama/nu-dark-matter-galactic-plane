@@ -1,6 +1,6 @@
 Copyright (c) 2026 Mauricio Bustamante
 
-The code (make_figures.py, plotting/, notebooks/) is licensed under the MIT License:
+The code (src/, tests/, scripts/, tools/, notebooks/, docs/) is licensed under the MIT License:
 
   Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
   associated documentation files (the "Software"), to deal in the Software without restriction,
@@ -17,9 +17,12 @@ The code (make_figures.py, plotting/, notebooks/) is licensed under the MIT Lice
   OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
   CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-The data (data/) and the figures (figures/) are licensed under the Creative Commons Attribution 4.0
-International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+The data (src/nudmgp/data/, results/) and the figures (figures/) are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
 The IceCube data shown in the figures are those released by the IceCube Collaboration, and the published
-limits are digitized from the works listed in data/published_limits.json; cite their papers (see
-README.md) when you use them.
+limits are digitized from the works listed in src/nudmgp/data/published_limits.json; cite their papers
+(see README.md) when you use them. The clumping table, src/nudmgp/data/clumping_fermi2015_fig1.csv, holds
+values read from Fig. 1 of Fermi-LAT Collaboration, JCAP 09 (2015) 008; cite that work when you use it.
+This repository ships no file of HDMSpectra; the package downloads them from the HDMSpectra repository,
+where they are under the MIT License of their authors.

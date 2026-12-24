@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "nudmgp: high-energy neutrinos from dark matter and from the Galactic plane"
+message: "If you use this software or these data in academic work, please cite the paper that they accompany."
+type: software
+authors:
+  - family-names: Bustamante
+    given-names: Mauricio
+    orcid: "https://orcid.org/0000-0001-6923-0865"
+repository-code: "https://github.com/mbustama/nu-dark-matter-galactic-plane"
+abstract: >-
+  Code and data behind the paper "Dark matter or the Galactic plane? Present and future
+  high-energy neutrino limits on dark matter decay and annihilation": the dark-matter halo of
+  the Milky Way and its integrals along the line of sight, the neutrino spectra and fluxes from
+  dark matter in the Galaxy and in the rest of the Universe, the statistics of the search, every
+  limit of the paper, and the numbers and code that redraw its figures.
+keywords:
+  - dark matter
+  - high-energy neutrinos
+  - Galactic plane
+  - neutrino telescopes
+  - IceCube
+license: MIT
+version: 0.1.0
+date-released: "2026-12-24"
+preferred-citation:
+  type: article
+  title: "Dark matter or the Galactic plane? Present and future high-energy neutrino limits on dark matter decay and annihilation"
+  authors:
+    - family-names: Bustamante
+      given-names: Mauricio
+  year: 2027
+  status: "in-preparation"

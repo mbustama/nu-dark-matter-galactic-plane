@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nudmgp"
+version = "0.1.0"
+description = "High-energy neutrinos from dark matter and from the Galactic plane: halo, spectra, and fluxes of decaying or annihilating dark matter, and the limits and figures of the paper that this code accompanies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Mauricio Bustamante"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Astronomy"
+]
+# h5py and six are needed by the reader of HDMSpectra, which the package downloads the first time a spectrum is
+# computed (see nudmgp.hdmspectra).
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.9",
+    "h5py",
+    "six"
+]
+
+[project.optional-dependencies]
+# The figures of the paper. Their text is typeset with LaTeX, so a LaTeX installation is needed too.
+plot = ["matplotlib>=3.5", "pandas"]
+test = ["pytest"]
+notebooks = ["matplotlib>=3.5", "pandas", "nbformat", "nbclient", "ipykernel"]
+docs = ["sphinx", "sphinx-rtd-theme", "sphinx-copybutton", "sphinxcontrib-bibtex"]
+
+[project.urls]
+Repository = "https://github.com/mbustama/nu-dark-matter-galactic-plane"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+nudmgp = ["data/*.json", "data/*.csv", "data/*.md", "data/figures/*.json", "figures/matplotlibrc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# The slow tests go through every mass of the paper and draw every figure again; run them with `pytest -m slow`.
+addopts = "-m 'not slow'"
+markers = ["slow: goes through every mass of the paper, or draws every figure of the paper again"]
+# HDMSpectra sets small negative values of its interpolation to zero near the top of the spectrum; the package
+# turns its printed message into this warning, which is expected in the tests.
+filterwarnings = ["ignore::nudmgp.hdmspectra.InterpolationWarning"]
