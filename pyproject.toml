@@ -38,6 +38,7 @@ notebooks = ["matplotlib>=3.5", "pandas", "nbformat", "nbclient", "ipykernel"]
 docs = ["sphinx", "sphinx-rtd-theme", "sphinx-copybutton", "sphinxcontrib-bibtex"]
 
 [project.urls]
+Documentation = "https://mbustama.github.io/nu-dark-matter-galactic-plane/"
 Repository = "https://github.com/mbustama/nu-dark-matter-galactic-plane"
 
 [tool.setuptools.packages.find]

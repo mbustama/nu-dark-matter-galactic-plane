@@ -7,6 +7,7 @@ authors:
     given-names: Mauricio
     orcid: "https://orcid.org/0000-0001-6923-0865"
 repository-code: "https://github.com/mbustama/nu-dark-matter-galactic-plane"
+url: "https://mbustama.github.io/nu-dark-matter-galactic-plane/"
 abstract: >-
   Code and data behind the paper "Dark matter or the Galactic plane? Present and future
   high-energy neutrino limits on dark matter decay and annihilation": the dark-matter halo of

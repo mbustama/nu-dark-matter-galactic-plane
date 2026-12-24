@@ -1,0 +1,55 @@
+# Builds the documentation with Sphinx and publishes it on GitHub Pages, at
+# https://mbustama.github.io/nu-dark-matter-galactic-plane/, after each push to the main branch.
+name: Documentation
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+# What the deployment to GitHub Pages needs
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a newer push replaces a deployment that has not finished
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install the package and what the documentation needs
+        # The API reference is made by autodoc, which imports the package
+        run: pip install ".[docs]"
+
+      - name: Build the documentation
+        # The Makefile passes -W -n: a warning or an unresolved reference stops the build
+        run: make -C docs html
+
+      - name: Set up GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload the built pages
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs/build/html
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -189,9 +189,10 @@ spectra and fluxes need the table of HDMSpectra; they are skipped if it cannot b
 
 ## Documentation
 
-The documentation is in [`docs/`](docs). It has a manual that explains the calculation in the order of the paper, a
-page that traces every equation of the paper to its source and gives the derivations made for it, a guide to
-reproducing the paper, and a reference of every function. To build it:
+The documentation is online at <https://mbustama.github.io/nu-dark-matter-galactic-plane/>. It has a manual that
+explains the calculation in the order of the paper, a page that traces every equation of the paper to its source and
+gives the derivations made for it, a guide to reproducing the paper, and a reference of every function. Its source is
+in [`docs/`](docs), and each push to the `main` branch rebuilds the online pages. To build it on your computer:
 
 ```bash
 pip install -e ".[docs]"
