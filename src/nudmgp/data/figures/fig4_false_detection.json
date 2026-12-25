@@ -6,7 +6,7 @@
  "objects": {
   "TODAY_FAKE": {
    "description": "The largest false detection in the present search [sigma]: it uses no directions, so the plane cannot mimic dark matter.",
-   "value": 0.0844388383698674
+   "value": 0.0839386601247989
   },
   "fk": {
    "description": "False detections of dark matter, one row per telescope set, treatment of the plane, sky of the plane and case of dark matter; fake_sigma is the significance [sigma].",

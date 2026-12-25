@@ -372,12 +372,16 @@ is the shift of parameter :math:`p` from its nominal value, :math:`G_{p,i}` is t
 per unit of :math:`\theta_p`, :math:`V_i` is the number of dark-matter events at :math:`s = 1`, and
 :math:`X_{p,i}` is its change per unit of :math:`\theta_p`.
 
+Every number of events is computed for the livetime that IceCube states in the release of this sample,
+304 047 105 s, which is 9.63 years of 365.25 days :cite:`IceCube:GalacticPlaneData`. At the nominal values of the
+parameters, the model without dark matter then holds 59 518 events. The sample has 59 592.
+
 **Source (this work).** The model without dark matter is that of :cite:`Bustamante:2026knw`, summed over the sky
 and written to first order in its parameters. The last term was added for the paper: it makes the parameters of
 the detector change the dark-matter events as they change the other events.
 
 **Check (on the analysis code of the paper).** The fit of Eq. (7) with the :math:`\chi^2` of Eq. (9) was repeated
-with a different minimization routine. Without dark matter, 67 of the 84 energy bins lie within :math:`1\sigma` of
+with a different minimization routine. Without dark matter, 66 of the 84 energy bins lie within :math:`1\sigma` of
 the fitted model, as the paper prints, and for ten cases the limits of the two routines agree to 0.3% at 90% C.L.
 and to :math:`10^{-4}` at 95% C.L.
 
